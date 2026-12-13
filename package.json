@@ -1,0 +1,44 @@
+{
+  "name": "ai-lead-hunter",
+  "version": "1.0.0",
+  "description": "Telegram-first business discovery, website intelligence and lead generation platform",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "worker": "node src/workers/index.js",
+    "test": "LOG_LEVEL=silent node --test --test-concurrency=1 tests/unit/*.test.js tests/integration/*.test.js",
+    "test:unit": "LOG_LEVEL=silent node --test tests/unit/*.test.js",
+    "test:integration": "LOG_LEVEL=silent node --test --test-concurrency=1 tests/integration/*.test.js",
+    "check:env": "node scripts/check-env.js"
+  },
+  "keywords": [
+    "telegram",
+    "leads",
+    "discovery",
+    "seo-audit"
+  ],
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "bullmq": "^5.81.6",
+    "cheerio": "^1.2.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "grammy": "^1.48.0",
+    "ioredis": "^5.11.1",
+    "mongoose": "^8.24.13",
+    "pino": "^9.14.0",
+    "pino-http": "^10.5.0",
+    "playwright": "^1.55.0",
+    "undici": "^7.30.5",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
+  }
+}
